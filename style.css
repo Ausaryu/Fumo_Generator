@@ -1,0 +1,64 @@
+.fumo {
+  position: relative;
+  width: 512px;
+  height: 512px;
+  background: #222;
+  overflow: hidden;
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* base commune des masques */
+.mask {
+  background-color: white;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: contain;
+}
+
+/* couleurs */
+.skin-color {
+  background-color: #f2d0bd;
+  mask-image: url("assets/skin_color.webp");
+  -webkit-mask-image: url("assets/skin_color.webp");
+}
+
+.ears-color {
+  background-color: #f2d0bd;
+  mask-image: url("assets/ears_color.webp");
+  -webkit-mask-image: url("assets/ears_color.webp");
+}
+
+.eyes-color {
+  background-color: rgb(190, 30, 50);
+  mask-image: url("assets/eyes_color.webp");
+  -webkit-mask-image: url("assets/eyes_color.webp");
+}
+
+.front-hair-color {
+  background-color: #0f0f0f;
+  mask-image: url("assets/Front_hair_color.webp");
+  -webkit-mask-image: url("assets/Front_hair_color.webp");
+}
+
+.back-hair-color {
+  background-color: #0f0f0f;
+  mask-image: url("assets/back_hair_color.webp");
+  -webkit-mask-image: url("assets/back_hair_color.webp");
+}
+
+.ahoge-color {
+  background-color: #0f0f0f;
+  mask-image: url("assets/ahoge_color.webp");
+  -webkit-mask-image: url("assets/ahoge_color.webp");
+}
